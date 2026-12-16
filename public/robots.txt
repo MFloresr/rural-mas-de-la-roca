@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.masdelaroca.example/sitemap-index.xml
+Sitemap: https://rural-mas-de-la-roca.vercel.app/sitemap-index.xml
