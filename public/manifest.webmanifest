@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Mas de la Roca",
+  "short_name": "Mas de la Roca",
+  "description": "Tres alojamientos de piedra y madera en una masía entre viñas y bosque. Cielo oscuro, silencio y cocina de leña. Mira qué noches están libres y pide tu reserva.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#e4e8e0",
+  "theme_color": "#e4e8e0",
+  "icons": [
+    {
+      "src": "/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

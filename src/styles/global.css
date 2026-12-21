@@ -225,3 +225,6 @@ thead th { background: var(--bloque); }
 /* Zonas de color fijo (ocre, liquen): texto y líneas oscuros en los dos modos. */
 .seccion--liquen, .pie__aviso { color-scheme: light; color: #1c261f; }
 .btn:not(.btn--linea):not(.btn--noche):not(:hover) { color-scheme: light; color: #1c261f; }
+
+/* Con el botón de instalar la cabecera no cabe en móviles estrechos: se compactan los huecos */
+@media (max-width: 440px) { .cabecera__fila { gap: 8px; } .cabecera__acciones { gap: 6px; } }
